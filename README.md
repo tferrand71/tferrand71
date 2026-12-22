@@ -11,17 +11,19 @@ Je conçois des applications web, de la base de données jusqu'au déploiement s
 
 | Projet | Description | Technologies |
 |---|---|---|
-| **[dashboard](https://github.com/tferrand71/dashboard)** | Console d'administration de mon serveur : conteneurs, déploiements, statistiques, fichiers et Plex | Next.js, TypeScript, Prisma, Tailwind |
-| **[deploy-agent](https://github.com/tferrand71/deploy-agent)** | API qui déploie mes projets avec Docker depuis leur dépôt Git, avec secrets chiffrés et statistiques Traefik | Fastify, TypeScript, Prisma, Docker |
-| **[TheColoc](https://github.com/tferrand71/TheColoc)** | Application de colocation installable (PWA) : planning de ménage, listes, projets, annonces et notifications | Next.js, TypeScript, Prisma, Tailwind |
+| **dashboard** | Console d'administration de mon serveur : conteneurs, déploiements, statistiques, fichiers et Plex | Next.js, TypeScript, Prisma, Tailwind |
+| **deploy-agent** | API qui déploie mes projets avec Docker depuis leur dépôt Git, avec secrets chiffrés et statistiques Traefik | Fastify, TypeScript, Prisma, Docker |
+| **TheColoc** | Application de colocation installable (PWA) : planning de ménage, listes, projets, annonces et notifications | Next.js, TypeScript, Prisma, Tailwind |
 | **[Harmonie d'Épehy](https://harmonie-epehy.fr)** | Site de l'orchestre d'harmonie dans lequel je joue | Next.js |
 
 ## 🧩 Autres réalisations
 
-- **[ToDoMaster](https://github.com/tferrand71/Todolist)** : gestionnaire de tâches Android avec échéances, filtres et mode sombre
-- **[CV Creator](https://github.com/tferrand71/cv-creator)** : création de CV avec aperçu en temps réel et export PDF (React)
-- **[Générateur de QR codes](https://github.com/tferrand71/java-qr-code)** : application Java Swing avec personnalisation et export PDF
-- **[Mastermind](https://github.com/tferrand71/TP-MASTERMIND-JS)** : le jeu en JavaScript, [jouable en ligne](https://tferrand71.github.io/TP-MASTERMIND-JS/)
+- **ToDoMaster** : gestionnaire de tâches Android avec échéances, filtres et mode sombre
+- **CV Creator** : création de CV avec aperçu en temps réel et export PDF (React)
+- **Générateur de QR codes** : application Java Swing avec personnalisation et export PDF
+- **Mastermind** : le jeu en JavaScript
+
+*Le code de ces projets est privé : contactez-moi pour en voir un extrait.*
 
 ## 🧰 Compétences
 
